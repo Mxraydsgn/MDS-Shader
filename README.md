@@ -1,63 +1,322 @@
 <p align="center">
-  <img src="src/mdsava.jpg" width="500">
+  <img src="src/mdsava.jpg" width="600">
 </p>
 
-# MDS SHADER
-*ADDON AUTOSHADER FOR BLENDER <sup>Created by Mxray Design*</sup>
+<h1 align="center">MDS SHADER</h1>
 
-*Recommended Blender version: 5.0.1 and above*
+<p align="center">
+  <strong>Automatic Shader & Texture Setup Add-on for Blender</strong>
+</p>
+
+<p align="center">
+  Created by <strong>Mxray Design</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Blender-5.0.1%2B-orange?style=for-the-badge&logo=blender&logoColor=white">
+  <img src="https://img.shields.io/badge/Call%20of%20Duty-Supported-111111?style=for-the-badge&logo=callofduty&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="#-features">Features</a> •
+  <a href="#-supported-games">Supported Games</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-usage">Usage</a> •
+  <a href="#-all-nodes">Nodes</a> •
+  <a href="#-export-tools">Export Tools</a> •
+  <a href="#-social-links">Social</a>
+</p>
+
+---
+
+## ✦ About
+
+**MDS Shader** is a custom Blender add-on designed to automatically set up shaders and textures for models from the **Call of Duty** series.
+
+The add-on simplifies the workflow by automatically detecting textures and assigning them to customized shader setups, allowing you to get a properly configured material with minimal manual work.
+
+> **Recommended Blender version:** `5.0.1+`
+
+---
+
+## ✨ Features
+
+- 🎨 **Automatic shader setup**
+- 🖼️ **Automatic texture detection**
+- ⚙️ Custom **MDS shader nodes**
+- 🔄 **DirectX / OpenGL normal map control**
+- 🧩 Support for multiple Call of Duty titles
+- 📦 Works directly with exported game assets
+- 🚫 **No texture conversion required**
+- 🎛️ Custom UI designed specifically for the workflow
+- 🧱 Includes specialized shader nodes for different material types
+
+---
+
+## 🎮 Supported Games
+
+Currently supported Call of Duty games:
+
+| Game                                | Support |
+| ----------------------------------- | :-----: |
+| Call of Duty: Modern Warfare (2019) |    ✅    |
+| Call of Duty: Modern Warfare II     |    ✅    |
+| Call of Duty: Modern Warfare III    |    ✅    |
+| Call of Duty: Black Ops 6           |    ✅    |
+| Call of Duty: Black Ops 7           |    ✅    |
+
+> More games may be supported in future versions.
+
+---
+
+## 🖥️ Preview
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=hpri0gLGo-Y">
-    <img src="src/123.jpg" width="800">
+    <img src="src/123.jpg" width="900">
   </a>
 </p>
+
+<p align="center"><i>Click the image to watch the video</i></p>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=_7r-SiWezrQ">
-    <img src="src/weapon.jpg" width="800">
+    <img src="src/weapon.jpg" width="900">
   </a>
 </p>
 
-**New UI addon that automatically downloads textures to models from the _CALL OF DUTY_ series of games.**
+<p align="center"><i>Weapon shader / material workflow</i></p>
 
-The addon has a "DirectX/OpenGL" slider. It controls how you export the normal map using the "SALUKI" program. 
-- If you use DirectX, set the value to 0. 
-- If you use OpenGL, set the value to 1.
+---
+
+# 📦 Installation
+
+### Requirements
+
+- **Blender 5.0.1 or newer**
+- Supported Call of Duty game assets
+- Exported model in `.cast` format
+- Textures in one of the supported formats
+
+### Supported texture formats
+
+```text
+.tiff
+.dds
+.png
+.tga
+```
+
+### Installation
+
+1. Download the latest version of **MDS Shader**.
+2. Open Blender.
+3. Go to:
+
+```text
+Edit → Preferences → Extensions
+```
+
+4. Install the MDS Shader add-on.
+5. Enable the add-on.
+6. Restart Blender if required.
+
+---
+
+# 🚀 Usage
+
+MDS Shader is designed to make the material setup as automatic as possible.
+
+Simply provide the exported model and its textures, and the add-on will detect the available texture maps and build the appropriate shader setup.
+
+### Important
+
+> **You do NOT need to convert your textures before using the add-on.**
+
+Keep the original texture files in their original formats.
+
+---
+
+# 🔵 DirectX / OpenGL
+
+The add-on includes a **DirectX / OpenGL** slider that controls the normal-map orientation used by the shader workflow.
+
+This is especially important when exporting normal maps through **SALUKI**.
+
+| Normal Map | Value |
+| ---------- | :---: |
+| DirectX    |  `0`  |
+| OpenGL     |  `1`  |
+
+### Recommended settings
+
+```text
+DirectX → 0
+OpenGL  → 1
+```
+
 <p align="center">
   <img src="src/1tutor.jpg" width="1000">
 </p>
 
-> [!NOTE]
-> No need to convert textures, leave them as they are. <br>
-> The add-on has a customized version of shaders.
-> The add-on currently only works with the following game series:
-> - Modern Warfare 2019
-> - Modern Warfare II/III
-> - Black Ops 6/7
+---
 
-## ALL NODES:
-<img src="src/nodes.jpg" width="1000"/>
+# 📁 Texture Folder Structure
+
+The `_Images` folder must contain the actual texture files directly.
+
+### ✅ Correct
+
+```text
+_Images/
+├── body_c.dds
+├── body_n.dds
+├── body_s.dds
+├── weapon_c.dds
+├── weapon_n.dds
+└── weapon_s.dds
+```
+
+### ❌ Incorrect
+
+```text
+_Images/
+├── Body/
+│   ├── body_c.dds
+│   └── body_n.dds
+│
+├── Weapon/
+│   ├── weapon_c.dds
+│   └── weapon_n.dds
+```
+
+> **The `_Images` folder should not contain material-named subfolders.**
+> Put the texture files directly inside `_Images`.
+
+---
+
+# ⚠️ Important
 
 > [!WARNING]
-> The add-on only works with images in (.tiff .dds .png .tga) format and (.cast) models.
-> 
-> The “_Images” folder should not contain folders with the names of materials that contain images. It should only contain images and nothing else.
-> <img src="src/3tutor.jpg" width="1000"/>
+> MDS Shader currently supports images in:
+>
+> `.tiff` • `.dds` • `.png` • `.tga`
+>
+> Models must be exported in `.cast` format.
 
-# :ledger: Programs I use to export models:
-[Official dest1yo's discord](https://discord.gg/VKWWHd9tf) *(all the necessary programs are here)*
-- Cordycep 
-- Saluki
+---
 
-## MY SALUKI SETTINGS
-<img src="src/2tutor.jpg" width="1000"/>
+# 🧩 ALL NODES
 
-## MY SOCIAL LINKS:
-- [Open3dLab](https://open3dlab.com/user/171587/)
-- [Pinterest](https://www.pinterest.com/mxrdsng/mxraydesign/)
-- [Steam](https://steamcommunity.com/id/dilifamusic/)
-- [Instagram](https://www.instagram.com/prod.dilifa/)
-- Discord: DILIFA
+<p align="center">
+  <img src="src/nodes.jpg" width="1000">
+</p>
 
-## MDS SHADER V2 NEW TUTORIAL
-<img src="src/v2info.png" width="1000"/>
+MDS Shader includes a collection of custom shader nodes designed specifically for the supported Call of Duty material workflow.
+
+---
+
+# 🛠️ Export Tools
+
+## Programs I use to export models
+
+The following tools are used for the model extraction/export workflow:
+
+- **Cordycep**
+- **Saluki**
+
+### dest1yo's Discord
+
+All necessary export tools can be found in the official community:
+
+<p align="center">
+
+[**🔗 Official dest1yo's Discord**](https://discord.gg/VKWWHd9tf)
+
+</p>
+
+---
+
+# ⚙️ My SALUKI Settings
+
+<p align="center">
+  <img src="src/2tutor.jpg" width="1000">
+</p>
+
+These are the settings I currently use with **SALUKI** when preparing assets for MDS Shader.
+
+---
+
+# 🆕 MDS SHADER V2
+
+A new version of MDS Shader is currently being developed with an updated workflow and improved UI.
+
+<p align="center">
+  <img src="src/v2info.png" width="1000">
+</p>
+
+### What's new in V2?
+
+- ✨ New UI
+- 🎨 Improved shader workflow
+- ⚡ Faster material setup
+- 🧩 Improved texture detection
+- 🛠️ New tools and utilities
+- 🔧 Better Blender 5.x integration
+
+> More information and tutorials will be added as development continues.
+
+---
+
+# 📚 Tutorials
+
+For tutorials and demonstrations, check the videos above or visit my social pages.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hpri0gLGo-Y">
+    <img src="src/123.jpg" width="700">
+  </a>
+</p>
+
+---
+
+# 🌐 Social Links
+
+<p align="center">
+
+<a href="https://open3dlab.com/user/171587/">
+  <img src="https://img.shields.io/badge/Open3DLab-Profile-222222?style=for-the-badge">
+</a>
+
+<a href="https://www.pinterest.com/mxrdsng/mxraydesign/">
+  <img src="https://img.shields.io/badge/Pinterest-MxrayDesign-E60023?style=for-the-badge&logo=pinterest&logoColor=white">
+</a>
+
+<a href="https://steamcommunity.com/id/dilifamusic/">
+  <img src="https://img.shields.io/badge/Steam-Dilifa-171A21?style=for-the-badge&logo=steam&logoColor=white">
+</a>
+
+<a href="https://www.instagram.com/prod.dilifa/">
+  <img src="https://img.shields.io/badge/Instagram-@prod.dilifa-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+
+</p>
+
+<p align="center">
+
+**Discord:** `DILIFA`
+
+</p>
+
+---
+
+<h3 align="center">MDS SHADER</h3>
+
+<p align="center">
+  <i>Made for Call of Duty asset creators.</i>
+</p>
+
+<p align="center">
+  <strong>Created by Mxray Design</strong>
+</p>
