@@ -65,6 +65,7 @@ Currently supported Call of Duty games:
 | Call of Duty: Modern Warfare III    |    ✅    |
 | Call of Duty: Black Ops 6           |    ✅    |
 | Call of Duty: Black Ops 7           |    ✅    |
+| Call of Duty: Modern Warfare 4      |    ✅    |
 
 > More games may be supported in future versions.
 
