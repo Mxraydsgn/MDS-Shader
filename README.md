@@ -286,7 +286,7 @@ For tutorials and demonstrations, check the videos above or visit my social page
 
 <p align="center">
   <a href="https://youtu.be/-02De-ruIGA?si=mgDuJd-kTpe_t45d">
-    <img src="src/123.jpg" width="700">
+    <img src="src/v2tutor.jpg" width="900">
   </a>
 </p>
 
