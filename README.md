@@ -165,9 +165,9 @@ OpenGL  → 1
 
 # 📁 Texture Folder Structure
 
-The `_Images` folder must contain the actual texture files directly.
+The add-on supports 2 types of `_images` folders.
 
-### ✅ Correct
+### ✅ Option 1
 
 ```text
 _Images/
@@ -179,15 +179,15 @@ _Images/
 └── weapon_s.dds
 ```
 
-### ❌ Incorrect
+### ✅ Option 2
 
 ```text
 _Images/
-├── Body/
+├── material_name/
 │   ├── body_c.dds
 │   └── body_n.dds
 │
-├── Weapon/
+├── material_name/
 │   ├── weapon_c.dds
 │   └── weapon_n.dds
 ```
@@ -224,8 +224,8 @@ MDS Shader includes a collection of custom shader nodes designed specifically fo
 
 The following tools are used for the model extraction/export workflow:
 
-- **Cordycep**
-- **Saluki**
+- **[Cordycep](https://github.com/Scobalula/Cordycep) _(The page contains an old version. The current version is available on the developer's Discord channel)_**
+- **[Saluki](https://github.com/echo000/saluki-releases)**
 
 ### dest1yo's Discord
 
