@@ -251,6 +251,7 @@ All necessary export tools can be found in the official community:
 
 # ⚙️ My SALUKI Settings
 
+**The required setting is highlighted in blue**
 <p align="center">
   <img src="src/2tutor.png" width="1000">
 </p>
