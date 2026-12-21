@@ -168,7 +168,7 @@ The addon has 7 sections for you to work with:
 7. A library of exported animations that you can modify or delete for a selected skeleton
 
 <p align="center">
-  <img src="src/1tutor.jpg" width="1000">
+  <img src="src/sections.jpg" width="1000">
 </p>
 
 ---
@@ -280,12 +280,12 @@ A new version of MDS Shader is currently being developed with an updated workflo
 
 ---
 
-# 📚 Tutorials
+# 📚 MDS SHADER V2 update tutorial
 
 For tutorials and demonstrations, check the videos above or visit my social pages.
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=hpri0gLGo-Y">
+  <a href="https://youtu.be/-02De-ruIGA?si=mgDuJd-kTpe_t45d">
     <img src="src/123.jpg" width="700">
   </a>
 </p>
