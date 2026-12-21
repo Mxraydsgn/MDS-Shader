@@ -156,6 +156,16 @@ This is especially important when exporting normal maps through **SALUKI**.
 DirectX → 0
 OpenGL  → 1
 ```
+## 🪟 Addon sections
+
+The addon has 7 sections for you to work with:
+1. Main, for updating the add-on and downloading textures
+2. For adjusting materials to specific settings
+3. For loading camo textures onto weapons _(this window still doesn't work. I haven't yet figured out how to handle complex camo textures, so there's no point in using it for now)_
+4. For sprite sheet image uploads, the section automatically animates them
+5. Quick-access buttons for editing specific settings on material textures
+6. A window where you can quickly load 3D models
+7. A library of exported animations that you can modify or delete for a selected skeleton
 
 <p align="center">
   <img src="src/1tutor.jpg" width="1000">
@@ -165,7 +175,7 @@ OpenGL  → 1
 
 # 📁 Texture Folder Structure
 
-The add-on supports 2 types of `_images` folders.
+The addon supports 2 types of `_images` folders.
 
 ### ✅ Option 1
 
@@ -242,7 +252,7 @@ All necessary export tools can be found in the official community:
 # ⚙️ My SALUKI Settings
 
 <p align="center">
-  <img src="src/2tutor.jpg" width="1000">
+  <img src="src/2tutor.png" width="1000">
 </p>
 
 These are the settings I currently use with **SALUKI** when preparing assets for MDS Shader.
